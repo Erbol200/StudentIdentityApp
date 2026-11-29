@@ -1,0 +1,9 @@
+﻿@model StudentIdentityApp.ViewModels.LoginViewModel
+<h2>Кіру</h2>
+<form asp-action="Login" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <div class="mb-2"><label>Email</label><input asp-for="Email" class="form-control" /></div>
+    <div class="mb-2"><label>Құпиясөз</label><input asp-for="Password" class="form-control" /></div>
+    <button type="submit" class="btn btn-success">Кіру</button>
+    <a asp-action="Register" class="btn btn-link">Тіркелу</a>
+</form>

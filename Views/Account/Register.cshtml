@@ -1,0 +1,12 @@
+﻿@model StudentIdentityApp.ViewModels.RegisterViewModel
+<h2>Тіркелу</h2>
+<form asp-action="Register" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <div class="mb-2"><label>Аты</label><input asp-for="FirstName" class="form-control" /></div>
+    <div class="mb-2"><label>Тегі</label><input asp-for="LastName" class="form-control" /></div>
+    <div class="mb-2"><label>Email</label><input asp-for="Email" class="form-control" /></div>
+    <div class="mb-2"><label>Құпиясөз</label><input asp-for="Password" class="form-control" /></div>
+    <div class="mb-2"><label>Құпиясөзді растау</label><input asp-for="ConfirmPassword" class="form-control" /></div>
+    <button type="submit" class="btn btn-primary">Тіркелу</button>
+    <a asp-action="Login" class="btn btn-link">Кіру</a>
+</form>

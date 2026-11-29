@@ -1,0 +1,4 @@
+﻿@using StudentIdentityApp.Models
+@model List<Student>
+<div class="d-flex justify-content-between mb-3"><h2>Студенттер тізімі</h2><form asp-controller="Account" asp-action="Logout" method="post"><span>@User.Identity?.Name</span><button type="submit" class="btn btn-outline-danger btn-sm ms-2">Шығу</button></form></div>
+<table class="table table-bordered"><thead><tr><th>ID</th><th>Аты-жөні</th><th>Тобы</th>@if (User.IsInRole("Admin")) { <th>Әрекет</th> }</tr></thead><tbody>@foreach (var s in Model) { <tr><td>@s.Id</td><td>@s.FullName</td><td>@s.GroupName</td>@if (User.IsInRole("Admin")) { <td><form asp-action="Delete" asp-route-id="@s.Id" method="post"><button class="btn btn-danger btn-sm">Жою</button></form></td> }</tr> }</tbody></table>
