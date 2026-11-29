@@ -1,4 +1,5 @@
 ﻿# 5-апта үй тапсырмасы: ASP.NET Core Identity
+*Орындаған:* Жұмабай Нұрбол
 * *Платформа:* .NET 8 SDK, SQLite
 * *Іске қосу:* dotnet ef database update -> dotnet run
 * *Admin:* admin@test.com / Admin123!
